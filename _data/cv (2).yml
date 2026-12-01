@@ -1,0 +1,220 @@
+# CV data for the /cv/ page and the downloadable PDF (built by the "Render a CV" GitHub Action).
+# Section order and wording follow Karey's CV exactly. Sections appear in the order listed here.
+# Dates are free text, so write them exactly as you want them shown.
+# Formatting: entry names are NOT bold automatically. Use **bold** for organizations and *italics* for roles
+# (wrap the whole value in quotes when it starts with * ), e.g. name: "**Heat Transfer Research, Inc.**" / name: "*Test Engineer I & II*"
+# Sub-headings inside a section: a line like "**PEER-REVIEWED JOURNAL ARTICLES**" (in a list of text lines), or an
+# entry with only  name: "**ALL CAPS TEXT**"  (in a list of named entries). Both show as green sub-headings on the website.
+# A second line in a summary: end the first line with two spaces and \n, e.g. summary: "*Role*  \nResearch Advisor: Dr. X"
+# Publications use ACS style: Authors (Last, F.; ...). Title. *Journal Year, Volume(Issue), Pages.* [DOI](link).
+# Note: write ⁠ between bold/italic text and a following semicolon (e.g. **Maynor, K.**⁠; ) or the PDF drops the semicolon.
+
+cv:
+  name: Karey Maynor
+  # email: you@gatech.edu        # ← add the address you want public, then remove the "#"
+  website: https://karey-maynor.github.io
+  social_networks:
+    - network: ORCID
+      username: 0009-0009-3351-8408
+    - network: LinkedIn
+      username: kareymaynor
+
+  sections:
+    Academic Appointments:
+      - name: "**Georgia Institute of Technology – Atlanta, GA**"
+        date: Aug. 2026 – Present
+        summary: "*Postdoctoral Fellow, George W. Woodruff School of Mechanical Engineering*  \nResearch Advisor: Dr. Akanksha Menon"
+
+    Education:
+      - name: "**The University of Texas at Austin – Austin, TX**"
+        date: Aug. 2026
+        summary: "*Ph.D. in Mechanical Engineering* | GPA: 4.00  \nDissertation: Techno-economic enhancement of hydrate-based technologies and direct air capture | Advisor: Dr. Vaibhav Bahadur"
+      - name: "**Texas A&M University – College Station, TX**"
+        date: May 2017
+        summary: "*B.S. in Chemical Engineering*  \nMinors in Business and Chemistry; Safety Engineering Certificate"
+
+    Research Interests:
+      - label: Transport Phenomena & Multiphase Systems
+        details: Multiphase heat and mass transfer, phase-change processes, thermal-fluid sciences, engineered interfaces
+      - label: Separations & Thermal Technologies
+        details: Carbon capture and sequestration, desalination, gas hydrates, thermal management
+      - label: Sustainable Energy & Resource Systems
+        details: Low-carbon hydrogen, electrochemical technologies, resource recovery, circular economy, process systems engineering
+
+    Publications:
+      - "**PEER-REVIEWED JOURNAL ARTICLES**"
+      - "[1] **Maynor, K.**⁠; Hamalian, M.; Bahadur, V. Ultrafast Formation of Carbon Dioxide Hydrates from Mixtures of Carbon Dioxide and Nitrogen Gases. *International Journal of Greenhouse Gas Control 2026, 155, 104751.* [DOI](https://doi.org/10.1016/j.ijggc.2026.104751)."
+      - "[2] **Maynor, K.**⁠; Hamalian, M.; Srivastava, S.; Pandey, J. S.; Bahadur, V. Review of Clathrate Hydrate-Based CO₂ Capture: Benchmarking Performance, Economics, and Life Cycle Considerations. *Journal of Environmental Chemical Engineering 2026, 14(6), 124335.* [DOI](https://doi.org/10.1016/j.jece.2026.124335)."
+      - "[3] **Maynor, K.**⁠; Arzumanyan, M.; Lin, N.; Bahadur, V. Levelized Cost Pass-through of Green Hydrogen in the Bioethanol Fuel Value Chain in U.S. Midwest. *Sustainable Energy Technologies and Assessments 2026, 87, 104911.* [DOI](https://doi.org/10.1016/j.seta.2026.104911)."
+      - "[4] Hamalian, M.; **Maynor, K.**⁠; Bahadur, V. Influence of Bubble Delivery Parameters on the Formation Kinetics and Composition of Carbon Dioxide Hydrate Slurry. *Chemical Engineering Journal 2025, 523, 168399.* [DOI](https://doi.org/10.1016/j.cej.2025.168399)."
+      - "[5] Hamalian, M.; Bhati, A.; **Maynor, K.**⁠; Bahadur, V. Techno-Economic Analysis of Electrochemical Carbon Capture from Oceanwater Integrated with Hydrates-Based Sequestration. *Applied Energy 2025, 392, 125960.* [DOI](https://doi.org/10.1016/j.apenergy.2025.125960)."
+      - "[6] **Maynor, K.**⁠; Bhati, A.; Hamalian, M.; Ferraria, A. M.; Ribeiro, A. P. D. C.; Moita, A. S.; Bahadur, V. Magnesium-Induced Rapid Nucleation of Tetrahydrofuran Hydrates. *Langmuir 2024, 40(41), 21758–21766.* [DOI](https://doi.org/10.1021/acs.langmuir.4c02882)."
+      - "[7] Bilyaz, S.; Bhati, A.; Hamalian, M.; **Maynor, K.**⁠; Soori, T.; Gattozzi, A.; Penney, C.; Weeks, D.; Xu, Y.; Hu, L.; Zhu, J. Y.; Nelson, J. K.; Hebner, R.; Bahadur, V. Modeling the Impact of High Thermal Conductivity Paper on the Performance and Life of Power Transformers. *Heliyon 2024, 10(6), e27783.* [DOI](https://doi.org/10.1016/j.heliyon.2024.e27783)."
+      - "**MANUSCRIPTS UNDER REVIEW**"
+      - "[UR1] Soori, T.; Zhang, R.; **Maynor, K.**⁠; Xu, Y.; Zhang, Q.; Hamalian, M.; Zhu, J. Y.; Nelson, K.; Hebner, R.; Hu, L.; Bahadur, V. Accelerated Thermal Aging and Life Estimation of Transformer Insulation Paper in Ester Oil. *Polymer Testing. Under review.*"
+      - "**MANUSCRIPTS IN PREPARATION**"
+      - "[IP1] **Maynor, K.**⁠; Bahadur, V. A Perspective on CO₂ Hydrates for Carbon Capture and Sequestration. *In preparation.*"
+      - "[IP2] **Maynor, K.**⁠; Hamalian, M.; Bahadur, V. Hydrates-Based Desalination for Brackish Water Treatment for Providing Water for Data Centers. *In preparation.*"
+      - "[IP3] **Maynor, K.**⁠; Bahadur, V. Techno-Economic and First-Principles Model of a Novel Mass Exchanger for Direct Air Carbon Capture. *In preparation.*"
+      - "**CONFERENCE PROCEEDINGS**"
+      - "[C1] **Maynor, K.**⁠; Hamalian, M.; Bahadur, V. Carbon Dioxide Hydrate Formation-Based Carbon Capture from Mixtures of Carbon Dioxide and Nitrogen. *Proceedings of ASME 2025 19th International Conference on Energy Sustainability, Westminster, CO, 2025.*"
+      - "[C2] **Maynor, K.**⁠; Childers, G.; Soori, T.; Lin, N.; Lewis, M.; Bahadur, V. System-Level and Techno-Economic Analysis of Ammonia Production from Clean Hydrogen in the Permian Basin in Texas. *Proceedings of ASME 2025 19th International Conference on Energy Sustainability, Westminster, CO, 2025.*"
+      - "[C3] Hamalian, M.; **Maynor, K.**⁠; Bahadur, V. Effects of Bubble Size and Density on CO₂ Hydrate Slurry Production for Carbon Sequestration. *Proceedings of ASME 2025 19th International Conference on Energy Sustainability, Westminster, CO, 2025. Best Paper Award.*"
+      - "**TECHNICAL REPORTS & WORKSHOPS**"
+      - "[T1] **Maynor, K.**⁠; Ribeiro, A. P. D. C. Carbon Dioxide Hydrates for Carbon Management: Opportunities for Capture, Storage and Utilization. *Workshop, 9th Multidisciplinary Symposium on Circular Economy and Urban Mining, Procida, Italy, 2026.*"
+      - "[T2] Arzumanyan, M.; Bahadur, V.; Ning, L.; Rupam, T. H.; **Maynor, K.**⁠; Katakam, S.; Usama, M. Water Use Requirements for Data Centers in Texas: A White Paper on the Evolving Demands of Water Use in Data Center Infrastructure in Texas. *Bureau of Economic Geology, The University of Texas at Austin, 2025.*"
+      - "[T3] **Maynor, K.**⁠; Huang, L. PHE-18-TR Shellside Boiling Tests in Plate-and-Shell Heat Exchanger. *Heat Transfer Research, Inc., Navasota, TX, 2018.*"
+
+    "Honors, Fellowships & Awards":
+      - name: Leigh Family Endowed Graduate Fellowship in Mechanical Engineering
+        date: "2025"
+        summary: The University of Texas at Austin
+      - name: Graduate School Professional Development Award
+        date: 2025, 2023
+        summary: The University of Texas at Austin
+      - name: "**National Science Foundation Graduate Research Fellowship**"
+        date: "2023"
+        summary: National Science Foundation
+      - name: Chevron Energy Graduate Fellow Award
+        date: "2023"
+        summary: Energy Institute, The University of Texas at Austin | Chevron
+      - name: Cockrell School of Engineering Thrust 2000 Fellowship
+        date: 2021 – 2025
+        summary: The University of Texas at Austin
+      - name: T.W. Whaley, Jr. Friends of Alec Endowed Scholarship
+        date: 2021 – 2022
+        summary: The University of Texas at Austin
+
+    Research Experience:
+      - name: "**Georgia Institute of Technology – Atlanta, GA**"
+        date: Aug. 2026 – Present
+        summary: "*Postdoctoral Fellow | [Water-Energy Research Lab](https://amenonlab.me.gatech.edu/)*  \nResearch Advisor: Dr. Akanksha Menon"
+        highlights:
+          - Investigating engineered heat and mass transfer surfaces to enhance air-gap diffusion distillation (AGDD) performance for high-salinity desalination and brine concentration.
+          - Developing COMSOL multiphysics models coupling heat and mass transfer to evaluate transport limitations and guide design and optimization of AGDD systems.
+      - name: "**The University of Texas at Austin – Austin, TX**"
+        date: Mar. 2022 – Aug. 2026
+        summary: "*Graduate Research Fellow | [Bahadur Research Group](https://bahadurlab.me.utexas.edu/)*  \nNSF Graduate Research Fellow, 2023 – 2026 | Research Advisor: Dr. Vaibhav Bahadur"
+      - name: "**Multiphase Separations & Carbon Management**"
+        highlights:
+          - Investigated CO₂ hydrate formation kinetics in mixed CO₂/N₂ streams using a bubble column reactor, evaluating magnesium-based kinetic promotion and gas composition effects for carbon capture and sequestration.
+          - Designed and executed tetrahydrofuran (THF) hydrate formation experiments to investigate magnesium-assisted nucleation promotion and hydrate formation mechanisms.
+          - Collaborated with researchers at Instituto Superior Técnico, University of Lisbon, to develop magnesium-based ionic liquids for carbon capture and gas separation.
+          - Developed system-level and techno-economic models of hydrate-based desalination using mixed-gas streams, benchmarking costs against CO₂ sequestration and conventional desalination.
+          - Developed first-principles, system-level, and techno-economic models of a novel mass exchanger for direct air capture, connecting transport performance with process-level costs.
+      - name: "**Thermal Management & Advanced Materials**"
+        highlights:
+          - Designed and fabricated thermal testbeds and developed ANSYS CFD simulations to characterize heat transfer enhancements in heat pipes and interposers for advanced electronics packaging through two Texas Institute of Electronics projects.
+          - Investigated insulating materials for power transformers in an ARPA-E-sponsored project, combining degradation and mechanical characterization with ANSYS thermal model validation.
+      - name: "**Sustainable Energy Systems & Techno-Economic Analysis**"
+        highlights:
+          - Developed Aspen Plus process simulations and MATLAB techno-economic models to evaluate the costs and emissions implications of low-carbon hydrogen-based ammonia production.
+          - Evaluated cost and emissions implications of electrified hydrogen production in Midwestern bioethanol supply chains using Aspen Plus, H2A-Lite, and GREET.
+      - name: "**Texas A&M University – College Station, TX**"
+        date: Summer 2016
+        summary: "*Undergraduate Research Assistant | [Systems Optimization & Multi-Scale Analysis Lab](https://people.tamu.edu/~hasan/)*  \nResearch Advisor: Dr. Faruque Hasan"
+        highlights:
+          - Investigated water extraction and purification from industrial effluent streams, developing a process superstructure and mixed-integer nonlinear programming (MINLP) model.
+
+    Teaching & Mentorship:
+      - name: "**TEACHING EXPERIENCE**"
+      - name: "**The University of Texas at Austin**"
+        date: Aug. 2022 – Apr. 2023
+        summary: "*Graduate Teaching Assistant | ME 139L: Experimental Heat Transfer Laboratory*"
+        highlights:
+          - Led two undergraduate laboratory sections per semester, delivering brief introductory discussions on heat transfer concepts and the objectives of each laboratory exercise.
+          - Instructed students in safe and effective use of laboratory equipment and guided them through pre-lab, experimental, and post-lab exercises, including experimental design, uncertainty analysis, and thermal systems analysis.
+      - name: "**RESEARCH MENTORSHIP**"
+      - name: "**The University of Texas at Austin**"
+        date: Aug. 2022 – Aug. 2026
+        summary: "*Graduate Research Mentor | Bahadur Research Group*"
+        highlights:
+          - Mentored five junior researchers (two doctoral, one master’s, and two undergraduate students), providing research guidance and supporting their development within the research group.
+      - name: "**PEDAGOGICAL TRAINING & PROFESSIONAL DEVELOPMENT**"
+      - name: "**Georgia Institute of Technology:** Future Faculty Fellows Program"
+      - name: "**The University of Texas at Austin:** Center for Teaching and Learning Teaching Preparation Series (Advanced Certification); Cockrell School of Engineering Teaching Assistant Certification"
+
+    Professional Experience:
+      - name: "**Heat Transfer Research, Inc. (HTRI) – Navasota, TX**"
+        date: Jun. 2017 – Jun. 2021
+        summary: "*Test Engineer I & II*"
+      - name: "**Experimental Research & Engineering**"
+        highlights:
+          - Conducted experimental investigations of heat transfer and fluid dynamics in closed-loop, pilot-scale test facilities, supporting fundamental research and engineering design validation.
+          - Designed and directed construction of a $107,000 experimental unit upgrade, delivering the project 33% under budget and two months ahead of schedule.
+          - Performed engineering calculations and experimental data analysis for theory-based investigations and design validation.
+      - name: "**Technical Leadership & Quality Management**"
+        highlights:
+          - Served as Technical Lead for the ISO 17025 quality management system, leading two reaccreditation audits and overseeing technical personnel during certified testing contracts.
+          - Led a cross-functional safety improvement initiative with management and research technicians, including standardization of HTRI’s hazard and operability (HAZOP) study process.
+
+    Academic Leadership & Service:
+      - name: "**UNIVERSITY SERVICE**"
+      - name: "**The University of Texas at Austin**"
+        summary: "*Faculty search and teaching award committees*"
+        highlights:
+          - Served on faculty search committees for the Cockrell School of Engineering Dean and Walker Department of Mechanical Engineering Chair, representing graduate student perspectives in academic leadership recruitment.
+          - Participated in faculty teaching award selection, contributing to recognition of instructional excellence in engineering education.
+      - name: "**GRADUATE STUDENT LEADERSHIP & COMMUNITY ENGAGEMENT**"
+      - name: "**Graduate Engineering Council (GEC) – The University of Texas at Austin**"
+      - name: "*President*"
+        date: Jun. 2023 – May 2024
+        highlights:
+          - Led the Graduate and Industry Networking Event (GAIN), bringing together more than 60 research poster presenters and 14 industry sponsors to foster academic-industry engagement.
+          - Directed distribution of over $10,000 in graduate research and travel grants for scholarly and professional development.
+          - Expanded graduate professional development seminars, community events, and fundraising initiatives; represented graduate students on the Senate of College Councils Presidents Committee.
+      - name: "*Financial Director*"
+        date: Jun. 2022 – May 2023
+        highlights:
+          - Managed organizational budgeting and fundraising for student outreach, seminars, and GAIN; served on the Senate of College Councils Financial Directors Committee supporting student activity funding allocations.
+      - name: "*IT & Webpage Director*"
+        date: Aug. 2021 – May 2022
+        highlights:
+          - Managed GEC’s website, social media, and digital communications, including redesigning its website to improve usability.
+      - name: "**Mechanical Engineering Mentor Program – The University of Texas at Austin**"
+        date: Aug. 2021 – May 2025
+        highlights:
+          - "*Mentor & Mentee*"
+      - name: "**POLICY-RELEVANT RESEARCH CONTRIBUTIONS**"
+        highlights:
+          - Contributed technical analysis to a Bureau of Economic Geology’s COMPASS research initiative white paper on data center water demand in Texas; findings were presented to the Texas Senate Committee on Water, Agriculture & Rural Affairs in September 2026 to inform water management and infrastructure policy discussions.
+      - name: "**PROFESSIONAL & SCHOLARLY SERVICE**"
+      - name: "**Conference Leadership:** Technical Session Chair, ASME Summer Heat Transfer Conference"
+      - name: "**Peer Review:** Separation and Purification Technology; ASME Summer Heat Transfer Conference; ASME Energy Sustainability Conference"
+
+    Invited Talks & Conference Presentations:
+      - "**INVITED TALKS**"
+      - "**Maynor, K.**⁠; Hamalian, M.; Bahadur, V. Process Intensification to Enable CO₂ Hydrate-Based Seabed Carbon Sequestration. *Invited Guest Seminar, Center for Energy Resource Engineering, Technical University of Denmark, Lyngby, Denmark, 2026.*"
+      - "**CONFERENCE ORAL PRESENTATIONS**"
+      - "**Maynor, K.**⁠; Hamalian, M.; Bahadur, V. Process Intensification to Enable CO₂ Hydrate-Based Seabed Carbon Sequestration. *11th International Conference on Gas Hydrates & 3rd European Conference on Gas Hydrates, Lyon, France, 2026.*"
+      - "**Maynor, K.**⁠; Hamalian, M.; Bahadur, V. Carbon Dioxide Hydrate Formation-Based Carbon Capture from Mixtures of Carbon Dioxide and Nitrogen. *ASME 19th International Conference on Energy Sustainability, Westminster, CO, 2025.*"
+      - "**Maynor, K.**⁠; Childers, G.; Soori, T.; Lin, N.; Lewis, M.; Bahadur, V. System-Level and Techno-Economic Analysis of Ammonia Production from Clean Hydrogen in the Permian Basin in Texas. *ASME Energy Sustainability (2025); Chevron Energy Fellows Virtual Forum (2024); ASME IMECE (2023).*"
+      - "**POSTERS & OTHER RESEARCH PRESENTATIONS**"
+      - "**Maynor, K.**⁠; Childers, G.; Soori, T.; Lin, N.; Lewis, M.; Bahadur, V. System-Level and Techno-Economic Analysis of Ammonia Production from Clean Hydrogen in the Permian Basin in Texas. *UT Austin Hydrogen Workforce Summit & Hydrogen Day (2024; 5th of 41 in poster competition); H₂@Scale in Texas Ribbon Cutting (2024); UT Energy Week (2024; oral and poster).*"
+
+    Technical Expertise:
+      - label: Research & Experimental Methods
+        details: Multiphase flow and hydrate formation, experimental heat and mass transfer, thermal-fluid testing, materials characterization, CFD, techno-economic analysis
+      - label: Computational & Process Modeling
+        details: COMSOL Multiphysics, ANSYS Fluent/Discovery, Aspen Plus, H2A-Lite, Greenhouse gases, Regulated Emissions, and Energy use in Technologies (GREET), GAMS
+      - label: Programming & Data Analysis
+        details: Python, MATLAB, LabVIEW
+
+    Professional Affiliations:
+      - American Society of Mechanical Engineers (ASME)
+      - American Institute of Chemical Engineers (AIChE)
+      - American Society of Thermal and Fluids Engineers (ASTFE)
+      - International Research Association on Circular Economy (IRACE)
+
+# PDF appearance (read by RenderCV only; the web page ignores this).
+design:
+  theme: classic
+  page:
+    size: us-letter
+    show_footer: false
+    show_top_note: false
+  entries:
+    allow_page_break: true   # lets long sections like Publications continue onto the next page
+  templates:
+    normal_entry:
+      main_column: "NAME\nSUMMARY\nHIGHLIGHTS"   # names are no longer auto-bold; formatting comes from ** / * in the data
